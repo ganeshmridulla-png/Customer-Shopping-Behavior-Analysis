@@ -1,0 +1,5 @@
+product_name,total_orders,reordered_orders,reorder_rate
+"Extra Virgin Olive Oil",2,2,100.00
+"Organic Avocado",2,2,100.00
+"Organic Raspberries",2,1,50.00
+"Green Beans",2,1,50.00

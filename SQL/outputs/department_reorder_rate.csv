@@ -1,0 +1,20 @@
+department,total_orders,reordered_orders,reorder_rate
+"personal care",4,4,100.00
+babies,5,5,100.00
+"dairy eggs",21,18,85.71
+breakfast,6,5,83.33
+deli,3,2,66.67
+frozen,9,6,66.67
+bakery,5,3,60.00
+snacks,17,10,58.82
+produce,39,22,56.41
+pantry,16,8,50.00
+"meat seafood",4,2,50.00
+household,6,3,50.00
+"dry goods pasta",2,1,50.00
+"canned goods",6,3,50.00
+beverages,22,9,40.91
+international,3,1,33.33
+pets,1,0,0.00
+alcohol,2,0,0.00
+bulk,1,0,0.00

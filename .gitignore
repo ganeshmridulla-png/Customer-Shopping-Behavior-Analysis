@@ -1,5 +1,4 @@
 Data/
-outputs/
 *.db
 .DS_Store
 .ipynb_checkpoints/
